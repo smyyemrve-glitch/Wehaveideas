@@ -34,7 +34,7 @@ h1{font:800 clamp(72px,14.2vw,196px)/.82 Montserrat,"Arial Black",sans-serif;let
 <div id="ana">
 <header class="in" id="ust">
   <div class="hero"><div class="t"><h1 aria-label="We Have Ideas">WE<br>HAVE<br>IDEAS.</h1><div><p>Moda, kampanya ve içerik için yaratıcı fikir, fotoğraf ve video prodüksiyon.</p><a class="btn" href="#iletisim">Projenizi konuşalım</a></div></div>
-  <img src="img/canta-bordo.jpg" alt="Bordo deri çanta" width="730" height="912"></div>
+  <img src="canta-bordo.jpg" alt="Bordo deri çanta" width="730" height="912"></div>
 </header>
 
 <main>
@@ -49,10 +49,10 @@ h1{font:800 clamp(72px,14.2vw,196px)/.82 Montserrat,"Arial Black",sans-serif;let
 @media(max-width:700px){.g{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:14px}.g>*,.g.r>*{grid-column:1!important;grid-row:auto!important}.k{gap:14px}}
 </style>
 <section class="in" id="isler" aria-label="İşler">
-  <div class="g"><h2>İç mekân</h2><img src="img/koltuk.jpg" alt="Deri ve krom koltuk, modern salon" width="730" height="912"><div class="k"><img loading="lazy" src="img/salon.jpg" alt="Gün ışığında modern salon" width="730" height="912"><img loading="lazy" src="img/ayna.jpg" alt="Çocuk odasında yeşil çerçeveli ayna" width="730" height="912"></div></div>
-  <div class="g r"><h2>Ürün ve moda</h2><img loading="lazy" src="img/deri-detay.jpg" alt="Deri çantanın iç cep detayı" width="730" height="912"><div class="k tek"><img loading="lazy" src="img/canta-gri.jpg" alt="Vizon deri çanta" width="730" height="912"></div></div>
-  <div class="g"><h2>Etkinlik</h2><img loading="lazy" src="img/duvar.jpg" alt="Etkinlikte ışıklandırılmış fotoğraf duvarı" width="730" height="912"><div class="k"><img loading="lazy" src="img/sahne.jpg" alt="Etkinlikte ışıklı sahne yazısı" width="730" height="912"><img loading="lazy" src="img/kutu.jpg" alt="Etkinlik masasında çikolata kutusu" width="730" height="912"></div></div>
-  <div class="g r"><h2>Otomotiv</h2><img loading="lazy" src="img/arazi-1.jpg" alt="Çamurlu beyaz arazi aracı" width="730" height="912"><div class="k tek"><img loading="lazy" src="img/arazi-2.jpg" alt="Göl kıyısında arazi araçları" width="730" height="912"></div></div>
+  <div class="g"><h2>İç mekân</h2><img src="koltuk.jpg" alt="Deri ve krom koltuk, modern salon" width="730" height="912"><div class="k"><img loading="lazy" src="salon.jpg" alt="Gün ışığında modern salon" width="730" height="912"><img loading="lazy" src="ayna.jpg" alt="Çocuk odasında yeşil çerçeveli ayna" width="730" height="912"></div></div>
+  <div class="g r"><h2>Ürün ve moda</h2><img loading="lazy" src="deri-detay.jpg" alt="Deri çantanın iç cep detayı" width="730" height="912"><div class="k tek"><img loading="lazy" src="canta-gri.jpg" alt="Vizon deri çanta" width="730" height="912"></div></div>
+  <div class="g"><h2>Etkinlik</h2><img loading="lazy" src="duvar.jpg" alt="Etkinlikte ışıklandırılmış fotoğraf duvarı" width="730" height="912"><div class="k"><img loading="lazy" src="sahne.jpg" alt="Etkinlikte ışıklı sahne yazısı" width="730" height="912"><img loading="lazy" src="kutu.jpg" alt="Etkinlik masasında çikolata kutusu" width="730" height="912"></div></div>
+  <div class="g r"><h2>Otomotiv</h2><img loading="lazy" src="arazi-1.jpg" alt="Çamurlu beyaz arazi aracı" width="730" height="912"><div class="k tek"><img loading="lazy" src="arazi-2.jpg" alt="Göl kıyısında arazi araçları" width="730" height="912"></div></div>
   <p class="hepsi"><a class="btn" href="#galeri">Galerinin tamamını görün</a></p>
 </section>
 
@@ -102,7 +102,7 @@ footer .btn{background:#fff;color:var(--wine)}footer .btn:hover{background:var(-
 <div class="alt"><span>WEHAVEIDEAS. Est. 2023</span><span><a href="https://www.instagram.com/artforart.tr/">@artforart.tr</a><a href="https://www.instagram.com/tufancekicurs/">@tufancekicurs</a></span></div></div></footer>
 <script>
 {
-  /* GALERİ: yeni fotoğraf eklemek için dosyayı img klasörüne koyun ve buraya bir satır ekleyin.
+  /* GALERİ: yeni fotoğraf eklemek için dosyayı index.html ile aynı yere yükleyin ve buraya bir satır ekleyin.
      Sırası: dosya adı, başlık, açıklama, kırpma oranı (boş bırakırsanız fotoğraf kendi oranında görünür). */
   const GALERI = [
     ['koltuk.jpg', 'İç mekân', 'Deri ve krom koltuk, modern salon', '4/5'],
@@ -118,8 +118,8 @@ footer .btn{background:#fff;color:var(--wine)}footer .btn:hover{background:var(-
     ['kutu.jpg', 'Etkinlik', 'Etkinlik masasında çikolata kutusu', '4/5'],
   ];
   const $ = i => document.getElementById(i), d = $('buyuk'), serit = $('serit');
-  $('kareler').innerHTML = GALERI.map(([f, b, a, o], i) => `<button type="button" data-i="${i}"><img src="img/${f}" alt="${a}"${o ? ` style="aspect-ratio:${o}"` : ''}><span aria-hidden="true">${b}</span></button>`).join('');
-  serit.innerHTML = GALERI.map(([f, b, a]) => `<figure><img loading="lazy" src="img/${f}" alt="${a}"><figcaption>${b}</figcaption></figure>`).join('');
+  $('kareler').innerHTML = GALERI.map(([f, b, a, o], i) => `<button type="button" data-i="${i}"><img src="${f}" alt="${a}"${o ? ` style="aspect-ratio:${o}"` : ''}><span aria-hidden="true">${b}</span></button>`).join('');
+  serit.innerHTML = GALERI.map(([f, b, a]) => `<figure><img loading="lazy" src="${f}" alt="${a}"><figcaption>${b}</figcaption></figure>`).join('');
 
   const simdi = () => Math.round(serit.scrollLeft / serit.clientWidth);
   const git = (i, behavior) => serit.scrollTo({ left: (i + GALERI.length) % GALERI.length * serit.clientWidth, behavior });
